@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "944614532541",
+    "project_id": "lab7a-nadhirah",
+    "storage_bucket": "lab7a-nadhirah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944614532541:android:84bcd36c6d2e551498ded4",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_nadhirah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCErfcaK8ojLkqFz9iesTpkKBp3XWrV0kM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
